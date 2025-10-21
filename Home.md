@@ -4,5 +4,6 @@
 
 ## Project Part 2 Deliverables
 - [Use Case Specifications](https://github.com/orgs/CMPUT301F25droids/projects/1/views/6)
-- [User Interface Mockup](https://www.figma.com/design/oeHZWhOqlYXnP2FiIBGPlQ/CMPUT301-droids-UI-mockup?node-id=37-2&p=f&t=e7GySyd9NFAmBenc-0)
+- [User Interface Mockup](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/User-Interface-Mockup)
+- [CRC cards](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/CRC-cards)
 - [Work Distribution](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Work-Distribution)
