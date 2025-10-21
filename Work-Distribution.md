@@ -13,6 +13,9 @@
 - Designed the flow of the mock up.
 - Comments describing complex components of the UI 
 
+### Mashdee
+- designed basically the whole mockup except admin
+
 ### Nafee
 - Contributed to Product Backlog by adding and organizing all user stories for `Admin` role on the Project board.
 - Assigned appropriate Story Points (S, M, L) to each Admin user story.
