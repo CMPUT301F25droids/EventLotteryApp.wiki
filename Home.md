@@ -1,11 +1,11 @@
 # Welcome to the *Event Lottery App* wiki!
 ## Team Members:
-| Name | CCID |
-|------|------------------|
-| Fadil Mustafa | fmustaf1 |
-| Suhayb Karim | suhayb |
-| Rayyan Islam | rrislam |
-| Nafee Ahnaf Siraj | nafeeahn |
+| Name | CCID | Meeting Attendance |
+|------|------------------|--------|
+| Fadil Mustafa | fmustaf1 |  |
+| Suhayb Karim | suhayb |  |
+| Rayyan Islam | rrislam |  |
+| Nafee Ahnaf Siraj | nafeeahn | Present |
 
 ## Project Part 2 Deliverables:
 - [Use Case Specifications](https://github.com/orgs/CMPUT301F25droids/projects/1/views/6)
