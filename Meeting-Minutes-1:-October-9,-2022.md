@@ -1,6 +1,6 @@
 # Attendance
-- Fadil Mustafa - Present
-- Nafee Ahnaf Siraj - Present
+- [x] Fadil Mustafa
+- [x] Nafee Ahnaf Siraj
 
 # Discussion
 - Discussed the project requirements for the Event Lottery System App and clarified the goals outlined in the project description.  
