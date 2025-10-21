@@ -12,3 +12,8 @@
 - Designed the admin mock up.
 - Designed the flow of the mock up.
 - Comments describing complex components of the UI 
+
+### Nafee
+- Contributed to Product Backlog by adding and organizing all user stories for `Admin` role on the Project board.
+- Assigned appropriate Story Points (S, M, L) to each Admin user story.
+- Made edits to the wiki Home page to improve the overall formatting of the page. 
