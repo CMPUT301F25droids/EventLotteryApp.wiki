@@ -13,6 +13,7 @@ The goal is to create a simple, attractive, and easy-to-use application with a f
 | Rayyan Islam | rrislam |
 | Nafee Ahnaf Siraj | nafeeahn |
 | Mashdee Abrar | mashdee |
+| Farah Abdullahi | fhabdull |
 
 
 ## Meeting Minutes:
