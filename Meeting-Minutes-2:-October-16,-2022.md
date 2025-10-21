@@ -2,7 +2,7 @@
 - [x] Fadil Mustafa
 - [x] Nafee Ahnaf Siraj
 - [x] Rayyan Islam
-
+- [x] Farah Abdullahi
 # Discussion
 - Reviewed our overall project progress since the first project meeting.  
 - Discussed the UI mockup design, including layout choices and user interactions.  
