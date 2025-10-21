@@ -13,8 +13,7 @@ The goal is to create a simple, attractive, and easy-to-use application with a f
 | Rayyan Islam | rrislam |
 | Nafee Ahnaf Siraj | nafeeahn |
 | Mashdee Abrar | mashdee |
-| Farah Abdullahi | fhabdull |
-
+| Farah Abdullahi | fhabdull|
 
 ## Meeting Minutes:
 - [Meeting 1](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Meeting-Minutes-1:-October-9,-2022)

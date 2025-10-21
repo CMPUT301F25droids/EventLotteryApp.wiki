@@ -20,6 +20,13 @@
 - Helped review the backlog to ensure every User, Organizer, and Admin story was assigned a status, role, and story point.
 - Wrote our project meeting discussion documentation.
 
+
 ### Rayyan
 - Contributed to CRC cards
 - Helped review user stories, assigning each a category between S, M and L for part 3
+
+### Farah
+- Documented initial object-oriented analysis using CRC-cards.
+- Described the most important anticipated classes their responsibilities and collaborators.
+- included optional classes incase we need them.
+- give the classes a detailed responsbilities.
