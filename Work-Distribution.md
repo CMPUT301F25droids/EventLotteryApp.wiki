@@ -22,4 +22,4 @@
 
 ### Rayyan
 - Contributed to CRC cards
-- Helped review user stories, assigning each a category as important or not for part 3
+- Helped review user stories, assigning each a category between S, M and L for part 3
