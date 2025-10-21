@@ -3,6 +3,8 @@
 - [x] Nafee Ahnaf Siraj
 - [x] Rayyan Islam
 - [x] Farah Abdullahi
+- [] Mashdee Abrar (sick)
+
 # Discussion
 - Reviewed our overall project progress since the first project meeting.  
 - Discussed the UI mockup design, including layout choices and user interactions.  
