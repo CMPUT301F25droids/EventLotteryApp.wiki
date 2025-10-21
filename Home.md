@@ -1,6 +1,6 @@
 # Welcome to the EventLotteryApp Wiki!
 ## Team Members:
-| Name | GitHub Username |
+| Name | CCID |
 |------|------------------|
 | Fadil Mustafa | fmustaf1 |
 | Suhayb Karim | suhayb |
