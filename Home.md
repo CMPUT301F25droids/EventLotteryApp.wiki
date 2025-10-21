@@ -2,6 +2,7 @@
 ## Team Members:
 - Fadil Mustafa - fmustaf1
 - Suhayb Karim - suhayb
+- Rayyan Islam - rrislam
 
 ## Project Part 2 Deliverables
 - [Use Case Specifications](https://github.com/orgs/CMPUT301F25droids/projects/1/views/6)
