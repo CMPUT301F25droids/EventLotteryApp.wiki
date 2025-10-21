@@ -5,3 +5,10 @@
 - Added a backlog Kanban board to the project page.
 - Added user stories for both `organization` and `user` roles as issues on the project page.
 - Structured initial wiki.
+
+### Suhayb
+- User interface mock up and story board.
+- Created early mock up design.
+- Designed the admin mock up.
+- Designed the flow of the mock up.
+- Comments describing complex components of the UI 
