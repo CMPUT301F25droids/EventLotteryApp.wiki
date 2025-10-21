@@ -16,4 +16,5 @@
 ### Nafee
 - Contributed to Product Backlog by adding and organizing all user stories for `Admin` role on the Project board.
 - Assigned appropriate Story Points (S, M, L) to each Admin user story.
-- Made edits to the wiki Home page to improve the overall formatting of the page. 
+- Made edits to the wiki Home page to improve the overall formatting of the page.
+- Helped review the backlog to ensure every User, Organizer, and Admin story was assigned a status, role, and story point.
