@@ -1,5 +1,4 @@
 # Welcome to the *EventLotteryApp* Wiki!
-
 ## Team Members:
 | Name | CCID |
 |------|------------------|
