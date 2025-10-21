@@ -2,6 +2,7 @@
 - [x] Fadil Mustafa
 - [x] Nafee Ahnaf Siraj
 - [x] Rayyan Islam
+- [X] Farah Abdullahi
 
 # Discussion
 - Discussed the project requirements for the Event Lottery System App and clarified the goals outlined in the project description.  
