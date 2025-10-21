@@ -1,0 +1,3 @@
+- Contributed to Product Backlog by adding and organizing all Admin user stories in GitHub Project board.
+- Assigned appropriate Story Points (S, M, L) to each Admin user story.
+- Made edits to the wiki Home page to improve the overall formatting of the page. 
