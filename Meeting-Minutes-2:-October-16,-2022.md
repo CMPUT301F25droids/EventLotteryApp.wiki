@@ -1,6 +1,7 @@
 # Attendance
 - [x] Fadil Mustafa
 - [x] Nafee Ahnaf Siraj
+- [x] Rayyan Islam
 
 # Discussion
 - Reviewed our overall project progress since the first project meeting.  
