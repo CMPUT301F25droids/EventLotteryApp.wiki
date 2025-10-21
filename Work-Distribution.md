@@ -20,6 +20,6 @@
 - Helped review the backlog to ensure every User, Organizer, and Admin story was assigned a status, role, and story point.
 - Wrote our project meeting discussion documentation.
 
-## Rayyan
+### Rayyan
 - Contributed to CRC cards
 - Helped review user stories, assigning each a category as important or not for part 3
