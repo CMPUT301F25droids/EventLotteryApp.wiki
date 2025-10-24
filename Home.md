@@ -18,6 +18,7 @@ The goal is to create a simple, attractive, and easy-to-use application with a f
 ## Meeting Minutes:
 - [Meeting 1](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Meeting-Minutes-1:-October-9,-2025)
 - [Meeting 2](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Meeting-Minutes-2:-October-16,-2025)
+- [Meeting 3](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Meeting-Minutes-3:-October-23,-2025)
 
 ## Project Part 2 Deliverables:
 - [Use Case Specifications](https://github.com/orgs/CMPUT301F25droids/projects/1/views/6)
