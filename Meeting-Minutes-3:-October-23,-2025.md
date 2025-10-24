@@ -3,7 +3,7 @@
 - [] Nafee Ahnaf Siraj
 - [] Rayyan Islam
 - [] Farah Abdullahi
-- [] Mashdee Abrar
+- [ ] Mashdee Abrar (sick)
 - [] Suhayb Karim
 
 # Discussion
