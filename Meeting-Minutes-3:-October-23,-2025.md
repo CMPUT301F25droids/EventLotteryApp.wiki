@@ -1,5 +1,5 @@
 # Attendance
-- [] Fadil Mustafa
+- [ ] Fadil Mustafa
 - [] Nafee Ahnaf Siraj
 - [] Rayyan Islam
 - [] Farah Abdullahi
