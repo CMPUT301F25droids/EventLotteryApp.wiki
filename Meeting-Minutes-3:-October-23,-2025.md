@@ -2,7 +2,7 @@
 - [ ] Fadil Mustafa
 - [] Nafee Ahnaf Siraj
 - [] Rayyan Islam
-- [] Farah Abdullahi
+- [ ] Farah Abdullahi
 - [ ] Mashdee Abrar (sick)
 - [] Suhayb Karim
 
