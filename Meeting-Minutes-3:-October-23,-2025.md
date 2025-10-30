@@ -4,7 +4,7 @@
 - [] Rayyan Islam
 - [ ] Farah Abdullahi
 - [ ] Mashdee Abrar (sick)
-- [] Suhayb Karim
+- [x] Suhayb Karim
 
 # Discussion
 - Javdocs for each function/classes/code blocks
