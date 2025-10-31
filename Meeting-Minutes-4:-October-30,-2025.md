@@ -17,3 +17,10 @@ Meeting minutes from today
 - Story board description
 - Flow of story board description
 - Pick user stories to work on before project meeting, try to demo work during lab session (project meeting).
+
+# Reflection Questions
+
+Suhayb Karim:
+1. Worked on setting up the UI for authentication screen i.e. login, sign up; started UI for entrants role.
+2. Next I will working on finishing the UI for entrants and adding functionalities.
+3. There is nothing blocking me.
