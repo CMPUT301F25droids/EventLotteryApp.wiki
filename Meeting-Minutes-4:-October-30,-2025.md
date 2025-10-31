@@ -1,0 +1,23 @@
+# Attendance
+- [x] Fadil Mustafa
+- [x] Nafee Ahnaf Siraj
+- [] Rayyan Islam
+- [] Farah Abdullahi
+- [] Mashdee Abrar
+- [x] Suhayb Karim
+
+# Discussion
+Meeting minutes from today
+- Make sure to have sub issues within each user story. Sub issues should ideally be linked to code or dev features.
+- Saperate out CRC cards so they actually look like cards.
+- Embed CRC cards image in the wiki.
+- Divide user stories and add them to meeting minutes
+- Questions
+ - What we have worked on
+ - What we are working on
+ - What we will work on
+ - If you havent worked on anything yet, why?
+- Divide UI mockup into two aspects
+- Story board description
+- Flow of story board description
+- Pick user stories to work on before project meeting, try to demo work during lab session (project meeting).
