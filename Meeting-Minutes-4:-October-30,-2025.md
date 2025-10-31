@@ -12,11 +12,7 @@ Meeting minutes from today
 - Saperate out CRC cards so they actually look like cards.
 - Embed CRC cards image in the wiki.
 - Divide user stories and add them to meeting minutes
-- Questions
- - What we have worked on
- - What we are working on
- - What we will work on
- - If you havent worked on anything yet, why?
+- Questions (What we have worked on; What we are working on; What we will work on; If you havent worked on anything yet, why?)
 - Divide UI mockup into two aspects
 - Story board description
 - Flow of story board description
