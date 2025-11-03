@@ -1,65 +1,82 @@
 # User:
-**US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Suhayb)****
+**US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Suhayb)**
 * UI Component: button to join waitlist		
 * Backend: add user to waitlist of the event
 
-**US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Suhayb)****
+**US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Suhayb)**
 * UI Component: add leave waitlist button to event details page if user is in waitlist
 * Backend: remove user from waitlist
 
 **US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Suhayb)**
 * UI Component: home page of events showing event posters; events are clickable
 * Backend: retrieve all the presently active events
-**US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Suhayb)
+
+**US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Suhayb)**
 * UI Components: add filter buttons and options to home page
 * Backend: apply selected filters to the list of events
-**US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app (Nafee)
+
+**US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app (Nafee)**
 * UI Component: upon sign up request user to input; on the user profile page allow user to edit
 * Backend: save this is info as part of user attributes; allow updates 
-**US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile (Suhayb)
+
+**US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile (Suhayb)**
 * UI Component: on the user profile page allow user to edit
 * Backend: delete old information and store new information
-**US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. (Fadil)
+
+**US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. (Fadil)**
 * UI Component: add button for “My events” and provide a list of events joined and status on said page
 * Backend: track all events user is in waitlist for and respective statuses 
-**US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.  (Suhayb)
+
+**US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.  (Suhayb)**
 * UI Component: delete profile button on profile page
 * Backed: remove user and all related information from database
-**US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) (Fadil)
+
+**US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) (Fadil)**
 * UI Component: design notification content
 * Backend: upon selection, send signal to entrant device to display notification
-**US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Fadil)
+
+**US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Fadil)**
 * UI Component: design notification content
 * Backend: upon not being selected, send signal to entrant device to display notification
-**US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins (Farah)
+
+**US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins (Farah)**
 * UI Component: add opt out button on user profile page
 * Backend: block all signals that would display notifications
-**US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. (Rayyan)
+
+**US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. (Rayyan)**
 * UI Component: design notification content (to inform that lottery is being re-run);
 * Backend: Re-run lottery 
-**US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Rayyan)
+
+**US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Rayyan)**
 * UI Component: design button for accept
 * Backend: add user to “users that are allowed to register” list if invitation accepted
-**US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Rayyan)
+
+**US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Rayyan)**
 * UI Component: design decline button
 * Backend: do not add user to list of users that can register; notify organizer to re-run lottery
-**US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Farah)
+
+**US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Farah)**
 * UI Component: add waitlist count to event details page
 * Backend: getCount function for waitlist; update UI everytime count changes (i.e. someone joins/leaves)
-**US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Rayyan)
+
+**US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Rayyan)**
 * UI Component: add information area on event details page
 * Backend: display the information (set by organizer)
-**US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Mashdee)
+
+**US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Mashdee)**
 * UI Component: add Scan QR Code button; camera UI
 * Backend: access user camera; process QR code; lead user to the correct event page
-**US 01.06.02 As an entrant I want to be able sign up for an event from the event details. (Mashdee)
+
+**US 01.06.02 As an entrant I want to be able sign up for an event from the event details. (Mashdee)**
 * UI Component: design event details page with “Join waitlist” button
 * Backend: add user to waitlist if button clicked
-**US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Suhayb)
+
+**US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Suhayb)**
 * UI Component: None
 * Backend: track user device with user info; bypass authentication display i.e. login/signup
+
 # Organizer:
-**US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. (Mashdee)
+**US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. (Mashdee)**
 * UI Component: Create event button; Generate QR Code button
 * Backend: add event to the events database; generate QR code that links to event page
 **US 02.01.04 As an organizer, I want to set a registration period. (Fadil)
