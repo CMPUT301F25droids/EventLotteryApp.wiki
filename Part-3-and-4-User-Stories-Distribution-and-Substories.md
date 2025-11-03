@@ -2,7 +2,7 @@
 **US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Suhayb)****
 * UI Component: button to join waitlist		
 * Backend: add user to waitlist of the event 	
-**US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Suhayb)**
+**US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Suhayb)****
 * UI Component: add leave waitlist button to event details page if user is in waitlist
 * Backend: remove user from waitlist
 **US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Suhayb)**
