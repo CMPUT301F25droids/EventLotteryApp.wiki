@@ -84,11 +84,11 @@
 * UI Component: calendars to start and end date of period
 * Backend: store registration information with event; disable join waitlist list button until start date and after end date for entrants
 
-**US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Rayyan)**
+**US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Nafee)**
 * UI Component: add button; current waitlist page
 * Backend: upon click of button, retrieve list of entrants
 
-**US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Nafee)**
+**US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Rayyan)**
 * UI Component: add map option; display map and locations
 * Backend: retrieve locations of entrants and add to map
 
