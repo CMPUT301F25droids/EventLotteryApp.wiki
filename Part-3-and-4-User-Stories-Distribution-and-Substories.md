@@ -88,7 +88,7 @@
 * UI Component: add button; current waitlist page
 * Backend: upon click of button, retrieve list of entrants
 
-**US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Rayyan)**
+**US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Nafee)**
 * UI Component: add map option; display map and locations
 * Backend: retrieve locations of entrants and add to map
 
@@ -117,7 +117,7 @@
 * UI Component: number input field for sample size; “Run lottery” button
 * Backend: random selection algorithm that samples specified number of attendees
 
-**US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation. (Nafee)**
+**US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation. (Rayyan)**
 * UI Component: add “Draw Replacement” button to selected list display
 * Backend: trigger system to select a new entrant from waiting list
 
