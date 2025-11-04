@@ -19,9 +19,13 @@ The goal is to create a simple, attractive, and easy-to-use application with a f
 - [Meeting 1](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Meeting-Minutes-1:-October-9,-2025)
 - [Meeting 2](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Meeting-Minutes-2:-October-16,-2025)
 - [Meeting 3](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Meeting-Minutes-3:-October-23,-2025)
+- [Meeting 4](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Meeting-Minutes-4:-October-30,-2025)
 
 ## Project Part 2 Deliverables:
 - [Use Case Specifications](https://github.com/orgs/CMPUT301F25droids/projects/1/views/6)
 - [User Interface Mockup](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/User-Interface-Mockup)
 - [CRC cards](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/CRC-cards)
 - [Work Distribution](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Work-Distribution)
+
+## Project Part 3 & 4 Deliverables:
+- [Work Distribution](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Part-3-and-4-User-Stories-Distribution-and-Substories)
