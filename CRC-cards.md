@@ -1,5 +1,6 @@
 [CRC cards.pdf](https://github.com/user-attachments/files/23031768/CRC.cards.pdf)
-<img width="834" height="290" alt="classUser" src="https://github.com/user-attachments/assets/62f75bfd-e374-48c1-9dfe-131022483ab7" />
+<img width="869" height="286" alt="classUser" src="https://github.com/user-attachments/assets/a9c65c79-eb1f-4a55-a357-5d4f08e3a7c9" />
+
 <img width="835" height="328" alt="classEntrant" src="https://github.com/user-attachments/assets/c22f8ce9-d46d-457d-8b8a-cc9e602c11a9" />
 <img width="861" height="393" alt="classOrganizer" src="https://github.com/user-attachments/assets/b0846816-8a39-49ef-b6b3-4a3e166d3984" />
 
