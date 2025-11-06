@@ -4,3 +4,4 @@
 <img width="831" height="377" alt="classOrganizer" src="https://github.com/user-attachments/assets/6591f512-f63f-43f2-9e2b-8aa32fee192b" />
 <img width="834" height="325" alt="classAdministrator" src="https://github.com/user-attachments/assets/baaef9c0-6b61-47de-b6e7-d3971af4c985" /> 
 <img width="877" height="349" alt="classEvent" src="https://github.com/user-attachments/assets/726dd32b-e187-45d2-b03f-8528534576ba" />
+<img width="874" height="315" alt="classWaitingList" src="https://github.com/user-attachments/assets/bc5b20b3-0ec8-41e2-b679-d915a17e8123" />
