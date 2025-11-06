@@ -6,3 +6,4 @@
 <img width="877" height="349" alt="classEvent" src="https://github.com/user-attachments/assets/726dd32b-e187-45d2-b03f-8528534576ba" />
 <img width="874" height="315" alt="classWaitingList" src="https://github.com/user-attachments/assets/bc5b20b3-0ec8-41e2-b679-d915a17e8123" />
 <img width="857" height="307" alt="classLottery" src="https://github.com/user-attachments/assets/18d1585b-0aa2-4f1b-a0bf-4876a65e9201" />
+<img width="856" height="307" alt="classRegistration" src="https://github.com/user-attachments/assets/fb2320cb-6b66-4c9e-8c96-a356fc5964e6" />
