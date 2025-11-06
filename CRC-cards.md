@@ -12,3 +12,4 @@
 <img width="858" height="283" alt="classQRCode" src="https://github.com/user-attachments/assets/53155159-51ca-4c12-a56d-4a0098155073" />
 <img width="866" height="313" alt="classEventPoster" src="https://github.com/user-attachments/assets/73dbdfff-572f-4798-b091-6f492f7ffb6d" />
 <img width="855" height="281" alt="classProfile" src="https://github.com/user-attachments/assets/d74cfab8-f04e-4a5d-8b23-0bb7ee750091" />
+<img width="860" height="284" alt="classGeoverification" src="https://github.com/user-attachments/assets/5f7a4af8-7e81-410b-81f7-b4ff248c1f75" />
