@@ -8,3 +8,4 @@
 <img width="857" height="307" alt="classLottery" src="https://github.com/user-attachments/assets/18d1585b-0aa2-4f1b-a0bf-4876a65e9201" />
 <img width="856" height="307" alt="classRegistration" src="https://github.com/user-attachments/assets/fb2320cb-6b66-4c9e-8c96-a356fc5964e6" />
 
+<img width="865" height="339" alt="classNotification" src="https://github.com/user-attachments/assets/11aa3267-af91-4d3d-86b6-39a5e1843d88" />
