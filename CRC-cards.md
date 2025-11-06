@@ -10,3 +10,4 @@
 
 <img width="865" height="339" alt="classNotification" src="https://github.com/user-attachments/assets/11aa3267-af91-4d3d-86b6-39a5e1843d88" />
 <img width="858" height="283" alt="classQRCode" src="https://github.com/user-attachments/assets/53155159-51ca-4c12-a56d-4a0098155073" />
+<img width="866" height="313" alt="classEventPoster" src="https://github.com/user-attachments/assets/73dbdfff-572f-4798-b091-6f492f7ffb6d" />
