@@ -1,7 +1,7 @@
 # Attendance
 - [ ] Fadil Mustafa
-- [] Nafee Ahnaf Siraj
-- [] Rayyan Islam
+- [ ] Nafee Ahnaf Siraj
+- [ ] Rayyan Islam
 - [ ] Farah Abdullahi
 - [ ] Mashdee Abrar (sick)
 - [x] Suhayb Karim
