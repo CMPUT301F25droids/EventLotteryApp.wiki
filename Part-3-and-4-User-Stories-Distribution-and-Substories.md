@@ -68,8 +68,8 @@
 * Backend: access user camera; process QR code; lead user to the correct event page
 
 **US 01.06.02 As an entrant I want to be able sign up for an event from the event details. (Mashdee)**
-* UI Component: design event details page with “Join waitlist” button
-* Backend: add user to waitlist if button clicked
+* UI Component: display sign up button to user once the user wins the lottery and accepts
+* Backend: add user to signed up users if button clicked
 
 **US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Suhayb)**
 * UI Component: None
