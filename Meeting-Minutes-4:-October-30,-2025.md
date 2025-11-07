@@ -24,3 +24,6 @@ Suhayb Karim:
 1. Worked on setting up the UI for authentication screen i.e. login, sign up; started UI for entrants role.
 2. Next I will working on finishing the UI for entrants and adding functionalities.
 3. There is nothing blocking me.
+
+Fadil Mustafa
+1. Working on the notifications UI and logic ([US 01.04.01](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/9), [US 01.04.02](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/10), [US 02.05.01](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/28))
