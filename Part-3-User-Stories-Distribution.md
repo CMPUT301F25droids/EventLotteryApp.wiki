@@ -11,3 +11,4 @@
 
 **US 01.07.01 | Device-based identification (auto-login) | Entrant | Suhayb | Backend: Device ID tracking**
 
+# Sprint 2: Entrant Profiles & Information (Leads: Nafee & Suhayb)
