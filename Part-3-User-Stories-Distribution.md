@@ -22,3 +22,20 @@
 
 **US 01.02.04 | Delete profile | Entrant | Suhayb | UI: Delete button; Backend: Remove user data**
 
+# Sprint 3: Organizer Event Creation (Lead: Mashdee)
+
+**US 02.01.01 | Create event + generate QR code | Organizer | Mashdee | UI: Create Event Form; Backend: Add event, QR generation**
+
+**US 02.04.01 | Upload event poster | Organizer | Nafee | UI: Upload button; Backend: Store image**
+
+**US 02.01.04 | Set registration period | Organizer | Fadil | UI: Date pickers; Backend: Time validation**
+
+
+
+
+
+
+
+
+
+
