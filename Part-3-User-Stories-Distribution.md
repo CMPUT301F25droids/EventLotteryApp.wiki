@@ -26,9 +26,11 @@
 
 **US 02.01.01 | Create event + generate QR code | Organizer | Mashdee | UI: Create Event Form; Backend: Add event, QR generation**
 
-**US 02.04.01 | Upload event poster | Organizer | Nafee | UI: Upload button; Backend: Store image**
-
 **US 02.01.04 | Set registration period | Organizer | Fadil | UI: Date pickers; Backend: Time validation**
+
+US 02.02.01 | View entrants on waiting list | Organizer | Nafee | UI: Entrant list page; Backend: Fetch entrants from Firestore
+
+US 02.02.03 | Enable/disable geolocation requirement | Organizer | Nafee | UI: Toggle switch on event page; Backend: Update requireGeolocation flag
 
 
 # Sprint 4: Notification Prototype (Lead: Fadil & Farah)
