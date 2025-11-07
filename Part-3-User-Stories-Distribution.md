@@ -1,5 +1,5 @@
 # Sprint 1: Entrant Waitlist Features (Lead: Suhayb)
-US 01.01.01 | Join waiting list for an event | Entrant | Suhayb | UI: Join button, Backend: Add to waitlist
+**US 01.01.01 | Join waiting list for an event | Entrant | Suhayb | UI: Join button, Backend: Add to waitlist**
 
 US 01.01.01 | Join waiting list for an event | Entrant | Suhayb | UI: Join button, Backend: Add to waitlist
 US 01.01.02 | Leave waiting list for an event | Entrant | Suhayb | UI: Leave button, Backend: Remove from waitlist
