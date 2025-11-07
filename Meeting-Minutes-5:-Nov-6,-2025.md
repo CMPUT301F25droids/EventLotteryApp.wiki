@@ -1,5 +1,5 @@
 # Attendance
-
+- [X] Farah Abdullahi
 
 
 
