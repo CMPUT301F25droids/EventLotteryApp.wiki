@@ -29,6 +29,6 @@ The goal is to create a simple, attractive, and easy-to-use application with a f
 - [Work Distribution](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Work-Distribution)
 
 ## Part 3 - Sprint Planning and Reviews
-- [Work Distribution]
+- [Work Distribution](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Part-3-User-Stories-Distribution-and-Substories)
 ## Project Part 3 & 4 Deliverables:
 - [Work Distribution](https://github.com/CMPUT301F25droids/EventLotteryApp/wiki/Part-3-and-4-User-Stories-Distribution-and-Substories)
