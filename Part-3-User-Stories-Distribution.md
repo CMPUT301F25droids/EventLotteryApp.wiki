@@ -31,7 +31,13 @@
 **US 02.01.04 | Set registration period | Organizer | Fadil | UI: Date pickers; Backend: Time validation**
 
 
+# Sprint 4: Notification Prototype (Lead: Fadil & Farah)
 
+**US 01.04.01 | Notify selected entrants (“win”) | Entrant | Fadil | UI: Notification display; Backend: Trigger event**
+
+**US 01.04.02 | Notify non-selected entrants (“lose”) | Entrant | Fadil | UI: Notification display; Backend: Trigger event**
+
+**US 01.04.03 | Opt out of notifications | Entrant | Farah | UI: Toggle button; Backend: Update preference**
 
 
 
