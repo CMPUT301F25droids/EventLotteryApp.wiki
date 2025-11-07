@@ -40,7 +40,13 @@
 **US 01.04.03 | Opt out of notifications | Entrant | Farah | UI: Toggle button; Backend: Update preference**
 
 
+# Sprint 5: Lottery Invitation Response System (Lead: Rayyan)
 
+**US 01.05.05 | Display lottery selection criteria | Entrant | Rayyan | UI: TextView on event details; Backend: Fetch LotteryInfo from Firebase**
+
+**US 01.05.02 | Accept invitation to participate | Entrant | Rayyan | UI: Accept button on invitation screen; Backend: Move user from SelectedEntrants to AcceptedEntrants using Firebase transactions**
+
+**US 01.05.03 | Decline invitation to participate | Entrant | Rayyan | UI: Decline button on invitation screen; Backend: Move user from SelectedEntrants to DeclinedEntrants using Firebase transactions**
 
 
 
