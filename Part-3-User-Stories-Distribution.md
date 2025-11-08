@@ -3,7 +3,7 @@
 **US 01.01.01 | Join waiting list for an event | Entrant | Suhayb | UI: Join button, Backend: Add to waitlist**
 
 **US 01.01.01 | Join waiting list for an event | Entrant | Suhayb | UI: Join button, Backend: Add to waitlist**
-US 01.05.04   | how many total entrants are on the waiting list for an event| Entrant| Farah | 
+**US 01.05.04   | Total entrants on the waiting list for an event| Entrant| Farah | Backend: getCount function for waitlist;**
 
 **US 01.01.02 | Leave waiting list for an event | Entrant | Suhayb | UI: Leave button, Backend: Remove from waitlist**
 
