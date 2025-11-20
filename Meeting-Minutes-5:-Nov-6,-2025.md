@@ -1,4 +1,5 @@
 # Attendance
+- [x] Fadil Mustafa
 - [X] Farah Abdullahi
 - [X] Suhayb Karim
 
