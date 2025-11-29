@@ -27,3 +27,8 @@ Suhayb Karim:
 
 Fadil Mustafa
 1. Working on the notifications UI and logic ([US 01.04.01](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/9), [US 01.04.02](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/10), [US 02.05.01](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/28))
+
+Nafee Ahnaf Siraj
+1. Worked on the sing up page where the user can provide their name, email and optional phone number US 01.02.01
+2. Next I will be working on US 02.02.02 and US 02.02.02
+3. There is nothing blocking me.
