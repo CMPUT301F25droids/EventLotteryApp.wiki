@@ -30,5 +30,5 @@ Fadil Mustafa
 
 Nafee Ahnaf Siraj
 1. Worked on the sing up page where the user can provide their name, email and optional phone number US 01.02.01
-2. Next I will be working on US 02.02.02 and US 02.02.02
+2. Next I will be working on US 02.02.01 and US 02.02.03
 3. There is nothing blocking me.
