@@ -12,6 +12,6 @@
 2. Nothing is blocking me
 
 **Nafee**
-1. Connected the Users who sign up to the firebase, they can login with their email and password, also worked on US 02.02.01 and US 02.02.03
-2. Next will be working on the Admin user stories.
+1. Worked on the Admin user story US 03.04.01 and creating the Admin Home page when an admin logs in
+2. Next will be working on US 03.01.01, US 03.05.01, and US 03.05.01.
 3. There is nothing blocking me.
