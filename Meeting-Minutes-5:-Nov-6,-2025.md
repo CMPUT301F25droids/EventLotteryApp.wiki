@@ -21,3 +21,8 @@
 **Fadil**
 1. Worked on the notifications UI and logic ([US 01.04.01](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/9), [US 01.04.02](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/10))
 2. Wasn't able to finish [US 02.05.01](https://github.com/CMPUT301F25droids/EventLotteryApp/issues/28) and didn't integrate notifications with database due to midterms and other classes project submissions
+
+**Nafee**
+1. Connected the Users who sign up to the Firebase, they can login with their email and password, also worked on US 02.02.01 and US 02.02.03 backend.
+2. Next will be working on the Admin user stories. 
+3. Couldn't finish integrating US 02.02.01 and US 02.02.03 to the app itself due to consecutive midterms and other project deadlines.
