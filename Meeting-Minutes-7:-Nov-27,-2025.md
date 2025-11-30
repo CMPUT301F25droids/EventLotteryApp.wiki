@@ -1,8 +1,8 @@
 # Attendance
 - [x] Fadil Mustafa
-- [] Farah Abdullahi
+- [ ] Farah Abdullahi
 - [X] Suhayb Karim
-- [] Mashdee Abrar
+- [ ] Mashdee Abrar
 - [x] Suhayb Karim
 - [x] Nafee Ahnaf Siraj
 
