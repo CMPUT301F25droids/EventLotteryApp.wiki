@@ -24,5 +24,5 @@
 
 **Nafee**
 1. Connected the Users who sign up to the Firebase, they can login with their email and password, also worked on US 02.02.01 and US 02.02.03 backend and connected it to Firebase.
-2. Next will be working on the Admin user stories. 
+2. Next will be working on the Admin user stories (US 03.04.01 and US 03.01.01). 
 3. Couldn't finish integrating US 02.02.01 and US 02.02.03 to the app itself due to consecutive midterms and other project deadlines.
