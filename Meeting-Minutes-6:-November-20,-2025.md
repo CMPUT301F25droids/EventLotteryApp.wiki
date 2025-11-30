@@ -13,5 +13,5 @@
 
 **Nafee**
 1. Worked on the Admin user story US 03.04.01 and US 03.01.01, and created the Admin Home page when an admin logs in.
-2. Next will be working on US 03.01.01, US 03.05.01, and US 03.05.01.
+2. Next will be working on US 03.06.01, US 03.05.01, and US 03.05.01.
 3. There is nothing blocking me.
