@@ -1,8 +1,8 @@
 # Attendance
 - [x] Fadil Mustafa
-- [X] Rayyan
-- [x] Suhayb Karim
 - [x] Nafee Ahnaf Siraj
+- [x] Suhayb Karim
+- [X] Rayyan Islam
 
 # Reflection Questions
 
