@@ -7,6 +7,8 @@
 # Discussion
 - How to prepare for the presentation.
 - Need to integrate Event posters to the Event cards on Admin page Event list.
+- Need to create the Javadoc for the project
+- Need unit test files 
 
 **Nafee**
 1. Completed Admin user stories US 03.01.01, US 03.02.01, US 03.04.01, and US 03.05.01. Integrated the Admin page with the completed Admin user stories (an admin can now browse profiles and events, along with having the ability to delete them).
