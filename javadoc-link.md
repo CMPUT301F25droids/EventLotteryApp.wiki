@@ -1,0 +1,1 @@
+file:///C:/Users/suhay/OneDrive/Desktop/CMPUT301/EventLotteryApp/EventLotteryApp/app/src/index.html
